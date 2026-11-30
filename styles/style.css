@@ -154,6 +154,7 @@
 
 .card {
   display: grid;
+  align-content: start;
   min-inline-size: 0;
   gap: 10px;
 }
@@ -247,11 +248,12 @@
     padding-block: 60px;
   }
 
-  .section_layout_split {
+  .section_concentration,
+  .section_advice {
     grid-template-columns: 1fr 2fr;
   }
 
-  .section_layout_wide > .section__title {
+  .section_distractions > .section__title {
     inline-size: calc((100% - 40px) / 3);
   }
 
@@ -293,11 +295,12 @@
     grid-template-columns: repeat(3, auto);
   }
 
-  .section_layout_split {
+  .section_concentration,
+  .section_advice {
     grid-template-columns: 1fr 2.06fr;
   }
 
-  .section_layout_wide > .section__cards {
+  .section_distractions > .section__cards {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
